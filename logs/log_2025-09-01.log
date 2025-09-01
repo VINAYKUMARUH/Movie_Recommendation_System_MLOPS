@@ -1,0 +1,46 @@
+2025-09-01 00:05:45,760 - INFO - Model Training & COMET ML initialized..
+2025-09-01 00:05:46,380 - INFO - Data loaded successfully for Model Trainig
+2025-09-01 00:05:46,411 - INFO - Succesfully read the YAML file
+2025-09-01 00:05:46,411 - INFO - Loaded configuration from config.yaml
+2025-09-01 00:05:46,583 - INFO - Model created successfully....
+2025-09-01 00:06:09,720 - INFO - Model training Completed.....
+2025-09-01 00:06:09,721 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-01 00:06:09,794 - INFO - Model saved to artifacts/model/model.h5
+2025-09-01 00:06:09,796 - INFO - Extracting weights for user_embedding
+2025-09-01 00:06:09,799 - INFO - Extracting weights for anime_embedding
+2025-09-01 00:06:09,886 - INFO - User and Anime weights saved sucesfully....
+2025-09-01 00:27:03,222 - INFO - Model Training & COMET ML initialized..
+2025-09-01 00:27:03,336 - INFO - Data loaded successfully for Model Trainig
+2025-09-01 00:27:03,492 - INFO - Succesfully read the YAML file
+2025-09-01 00:27:03,492 - INFO - Loaded configuration from config.yaml
+2025-09-01 00:27:03,645 - INFO - Model created successfully....
+2025-09-01 00:27:33,999 - INFO - Model training Completed.....
+2025-09-01 00:27:34,000 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-01 00:27:34,066 - INFO - Model saved to artifacts/model/model.h5
+2025-09-01 00:27:34,069 - INFO - Extracting weights for user_embedding
+2025-09-01 00:27:34,072 - INFO - Extracting weights for anime_embedding
+2025-09-01 00:27:34,184 - INFO - User and Anime weights saved sucesfully....
+2025-09-01 00:47:47,705 - INFO - Data Processing Initialized
+2025-09-01 00:47:48,497 - INFO - Data loaded sucesfully for Data Processing
+2025-09-01 00:47:48,754 - INFO - Filtered users sucesfully...
+2025-09-01 00:47:49,837 - INFO - Scaling done for Processing 
+2025-09-01 00:47:49,913 - INFO - Done encoding for Users and Anime
+2025-09-01 00:47:50,268 - INFO - Data splitted successfully
+2025-09-01 00:47:50,285 - INFO - user2user_encoded saved sucesfully in processed directory
+2025-09-01 00:47:50,298 - INFO - user2user_decoded saved sucesfully in processed directory
+2025-09-01 00:47:50,346 - INFO - anim2anime_encoded saved sucesfully in processed directory
+2025-09-01 00:47:50,403 - INFO - anim2anime_decoded saved sucesfully in processed directory
+2025-09-01 00:47:54,857 - INFO - ALl the training testing data as well as rating_df is saved now..
+2025-09-01 00:47:58,178 - INFO - DF AND SYNOPSIS_Df saved successfully...
+2025-09-01 00:47:58,180 - INFO - Data Processing Pipeline Run successfully .... Congrats!
+2025-09-01 00:47:59,945 - INFO - Model Training & COMET ML initialized..
+2025-09-01 00:48:00,058 - INFO - Data loaded successfully for Model Trainig
+2025-09-01 00:48:00,090 - INFO - Succesfully read the YAML file
+2025-09-01 00:48:00,090 - INFO - Loaded configuration from config.yaml
+2025-09-01 00:48:00,160 - INFO - Model created successfully....
+2025-09-01 00:48:22,313 - INFO - Model training Completed.....
+2025-09-01 00:48:22,313 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-01 00:48:22,357 - INFO - Model saved to artifacts/model/model.h5
+2025-09-01 00:48:22,359 - INFO - Extracting weights for user_embedding
+2025-09-01 00:48:22,362 - INFO - Extracting weights for anime_embedding
+2025-09-01 00:48:22,407 - INFO - User and Anime weights saved sucesfully....

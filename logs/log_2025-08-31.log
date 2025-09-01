@@ -1,0 +1,13 @@
+2025-08-31 01:06:13,676 - INFO - Data Processing Initialized
+2025-08-31 01:06:14,354 - INFO - Data loaded sucesfully for Data Processing
+2025-08-31 01:06:14,590 - INFO - Filtered users sucesfully...
+2025-08-31 01:06:15,585 - INFO - Scaling done for Processing 
+2025-08-31 01:06:15,663 - INFO - Done encoding for Users and Anime
+2025-08-31 01:06:16,077 - INFO - Data splitted successfully
+2025-08-31 01:06:16,089 - INFO - user2user_encoded saved sucesfully in processed directory
+2025-08-31 01:06:16,101 - INFO - user2user_decoded saved sucesfully in processed directory
+2025-08-31 01:06:16,145 - INFO - anim2anime_encoded saved sucesfully in processed directory
+2025-08-31 01:06:16,191 - INFO - anim2anime_decoded saved sucesfully in processed directory
+2025-08-31 01:06:20,895 - INFO - ALl the training testing data as well as rating_df is saved now..
+2025-08-31 01:06:24,418 - INFO - DF AND SYNOPSIS_Df saved successfully...
+2025-08-31 01:06:24,420 - INFO - Data Processing Pipeline Run successfully .... Congrats!
