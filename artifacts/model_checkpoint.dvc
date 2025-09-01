@@ -1,0 +1,6 @@
+outs:
+- md5: 6aa34c9d74bd50003ac740e566adf535.dir
+  size: 33510264
+  nfiles: 1
+  hash: md5
+  path: model_checkpoint
